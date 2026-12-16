@@ -3,71 +3,71 @@
     "Driver": "TRC_Sherkain",
     "lprPos": 1,
     "dsrPos": 2,
-    "lpr": 1154.75,
+    "lpr": 1079,
     "dsr": 1377.75
   },
   {
     "Driver": "TRC_Art Vandelay",
     "lprPos": 2,
-    "dsrPos": 13,
-    "lpr": 1024.5,
-    "dsr": 1258.3
+    "dsrPos": 10,
+    "lpr": 1016.5,
+    "dsr": 1281.8
   },
   {
     "Driver": "Some Guy",
     "lprPos": 3,
-    "dsrPos": 12,
-    "lpr": 904.15,
-    "dsr": 1261.08
+    "dsrPos": 13,
+    "lpr": 846.65,
+    "dsr": 1266.08
+  },
+  {
+    "Driver": "Ian",
+    "lprPos": 4,
+    "dsrPos": 4,
+    "lpr": 842.9,
+    "dsr": 1327.45
   },
   {
     "Driver": "TRC_Shuck",
-    "lprPos": 4,
+    "lprPos": 5,
     "dsrPos": 3,
-    "lpr": 874.25,
-    "dsr": 1322.08
+    "lpr": 837.25,
+    "dsr": 1327.83
   },
   {
     "Driver": "Shade",
-    "lprPos": 5,
-    "dsrPos": 10,
-    "lpr": 844.25,
+    "lprPos": 6,
+    "dsrPos": 11,
+    "lpr": 799.25,
     "dsr": 1281.38
   },
   {
     "Driver": "TRC_3GGM4N",
-    "lprPos": 6,
-    "dsrPos": 33,
-    "lpr": 837.25,
-    "dsr": 1176.08
-  },
-  {
-    "Driver": "Ian",
     "lprPos": 7,
-    "dsrPos": 6,
-    "lpr": 794.4,
-    "dsr": 1305.2
+    "dsrPos": 34,
+    "lpr": 725.3,
+    "dsr": 1176.08
   },
   {
     "Driver": "TRC@SAF1",
     "lprPos": 8,
     "dsrPos": 14,
-    "lpr": 749.8,
+    "lpr": 706.8,
     "dsr": 1244.2
   },
   {
-    "Driver": "P. Zebra",
+    "Driver": "garnet_cobra YT",
     "lprPos": 9,
-    "dsrPos": 29,
-    "lpr": 647.85,
-    "dsr": 1179.93
+    "dsrPos": 1,
+    "lpr": 636.25,
+    "dsr": 1443.38
   },
   {
-    "Driver": "garnet_cobra YT",
+    "Driver": "P. Zebra",
     "lprPos": 10,
-    "dsrPos": 1,
-    "lpr": 619.25,
-    "dsr": 1391.88
+    "dsrPos": 31,
+    "lpr": 622.55,
+    "dsr": 1179.93
   },
   {
     "Driver": "JFass",
@@ -77,331 +77,331 @@
     "dsr": 1296
   },
   {
-    "Driver": "TRC Rude",
-    "lprPos": 12,
-    "dsrPos": 4,
-    "lpr": 503.25,
-    "dsr": 1311.88
-  },
-  {
     "Driver": "Chip",
-    "lprPos": 13,
+    "lprPos": 12,
     "dsrPos": 5,
-    "lpr": 501.25,
-    "dsr": 1306.63
-  },
-  {
-    "Driver": "C. Fang",
-    "lprPos": 14,
-    "dsrPos": 31,
-    "lpr": 499.1,
-    "dsr": 1178.1
+    "lpr": 521.25,
+    "dsr": 1314.63
   },
   {
     "Driver": "TRC_VKris95",
-    "lprPos": 15,
+    "lprPos": 13,
     "dsrPos": 7,
-    "lpr": 465,
+    "lpr": 458,
     "dsr": 1300.5
   },
   {
-    "Driver": "Jay",
-    "lprPos": 16,
-    "dsrPos": 38,
-    "lpr": 451.5,
-    "dsr": 1160
+    "Driver": "TRC Rude",
+    "lprPos": 14,
+    "dsrPos": 6,
+    "lpr": 452,
+    "dsr": 1311.88
   },
   {
-    "Driver": "TRC_Sully",
-    "lprPos": 17,
-    "dsrPos": 11,
-    "lpr": 434.25,
-    "dsr": 1262.48
-  },
-  {
-    "Driver": "TRC Z-DRUMMER",
-    "lprPos": 18,
-    "dsrPos": 40,
-    "lpr": 432.25,
-    "dsr": 1158.73
+    "Driver": "C. Fang",
+    "lprPos": 15,
+    "dsrPos": 23,
+    "lpr": 450,
+    "dsr": 1191.3
   },
   {
     "Driver": "TANNED-PumPum",
-    "lprPos": 19,
+    "lprPos": 16,
     "dsrPos": 9,
-    "lpr": 408,
-    "dsr": 1284
-  },
-  {
-    "Driver": "Heloskickass_VR",
-    "lprPos": 20,
-    "dsrPos": 16,
-    "lpr": 401.25,
-    "dsr": 1234.38
-  },
-  {
-    "Driver": "Nuni",
-    "lprPos": 21,
-    "dsrPos": 34,
-    "lpr": 385.6,
-    "dsr": 1171.3
+    "lpr": 430.4,
+    "dsr": 1295.2
   },
   {
     "Driver": "Big Daddy Korn",
-    "lprPos": 22,
-    "dsrPos": 37,
-    "lpr": 371.4,
-    "dsr": 1163.7
+    "lprPos": 17,
+    "dsrPos": 25,
+    "lpr": 424.7,
+    "dsr": 1188.35
+  },
+  {
+    "Driver": "Jay",
+    "lprPos": 18,
+    "dsrPos": 39,
+    "lpr": 416.25,
+    "dsr": 1160
+  },
+  {
+    "Driver": "TRC Z-DRUMMER",
+    "lprPos": 19,
+    "dsrPos": 41,
+    "lpr": 400,
+    "dsr": 1158.73
+  },
+  {
+    "Driver": "Nuni",
+    "lprPos": 20,
+    "dsrPos": 38,
+    "lpr": 394.45,
+    "dsr": 1164.1
+  },
+  {
+    "Driver": "TRC_Sully",
+    "lprPos": 21,
+    "dsrPos": 12,
+    "lpr": 388,
+    "dsr": 1280.48
   },
   {
     "Driver": "TRC_Apoc585",
-    "lprPos": 23,
+    "lprPos": 22,
     "dsrPos": 20,
-    "lpr": 358.85,
-    "dsr": 1199.08
+    "lpr": 360.45,
+    "dsr": 1205.08
   },
   {
-    "Driver": "Galahad",
+    "Driver": "Heloskickass_VR",
+    "lprPos": 23,
+    "dsrPos": 16,
+    "lpr": 346.75,
+    "dsr": 1234.38
+  },
+  {
+    "Driver": "TRC_Mik_ VY",
     "lprPos": 24,
-    "dsrPos": 17,
-    "lpr": 347.4,
-    "dsr": 1220.3
+    "dsrPos": 84,
+    "lpr": 339.25,
+    "dsr": 1055.83
   },
   {
     "Driver": "Shadowsboxing",
     "lprPos": 25,
     "dsrPos": 22,
-    "lpr": 340,
+    "lpr": 330,
     "dsr": 1192.5
   },
   {
-    "Driver": "TRC_Mik_ VY",
-    "lprPos": 26,
-    "dsrPos": 82,
-    "lpr": 339.25,
-    "dsr": 1055.83
-  },
-  {
-    "Driver": "Juancho",
-    "lprPos": 27,
-    "dsrPos": 26,
-    "lpr": 334.45,
-    "dsr": 1183.83
-  },
-  {
     "Driver": "M. Alkafaji",
-    "lprPos": 28,
+    "lprPos": 26,
     "dsrPos": 35,
     "lpr": 311.5,
     "dsr": 1169.75
   },
   {
+    "Driver": "Galahad",
+    "lprPos": 27,
+    "dsrPos": 17,
+    "lpr": 306.6,
+    "dsr": 1220.3
+  },
+  {
     "Driver": "Cracked-Canoe",
-    "lprPos": 29,
-    "dsrPos": 24,
-    "lpr": 304.75,
+    "lprPos": 28,
+    "dsrPos": 26,
+    "lpr": 301.75,
     "dsr": 1187.45
   },
   {
     "Driver": "mr_implausible",
-    "lprPos": 30,
+    "lprPos": 29,
     "dsrPos": 15,
     "lpr": 299.6,
     "dsr": 1239.8
   },
   {
-    "Driver": "TRC_Peckish",
-    "lprPos": 31,
-    "dsrPos": 19,
-    "lpr": 298.25,
-    "dsr": 1205.53
-  },
-  {
-    "Driver": "TRC_H. Santos",
-    "lprPos": 32,
-    "dsrPos": 30,
-    "lpr": 295.55,
-    "dsr": 1178.78
-  },
-  {
     "Driver": "cje2148",
-    "lprPos": 33,
+    "lprPos": 30,
     "dsrPos": 21,
     "lpr": 287,
     "dsr": 1197.5
   },
   {
+    "Driver": "Cleef",
+    "lprPos": 31,
+    "dsrPos": 70,
+    "lpr": 285.95,
+    "dsr": 1076.98
+  },
+  {
+    "Driver": "TRC_H. Santos",
+    "lprPos": 32,
+    "dsrPos": 36,
+    "lpr": 283.9,
+    "dsr": 1169.58
+  },
+  {
     "Driver": "TRC E. Grigolon",
-    "lprPos": 34,
-    "dsrPos": 41,
+    "lprPos": 33,
+    "dsrPos": 42,
     "lpr": 281.8,
     "dsr": 1152.9
   },
   {
-    "Driver": "Cleef",
+    "Driver": "Juancho",
+    "lprPos": 34,
+    "dsrPos": 28,
+    "lpr": 265.2,
+    "dsr": 1183.83
+  },
+  {
+    "Driver": "TRC_Peckish",
     "lprPos": 35,
-    "dsrPos": 74,
-    "lpr": 254.95,
-    "dsr": 1065.48
+    "dsrPos": 19,
+    "lpr": 246.25,
+    "dsr": 1205.53
+  },
+  {
+    "Driver": "audrey",
+    "lprPos": 36,
+    "dsrPos": 46,
+    "lpr": 245.7,
+    "dsr": 1136.85
   },
   {
     "Driver": "AndreiRaetsel",
-    "lprPos": 36,
+    "lprPos": 37,
     "dsrPos": 45,
-    "lpr": 249.4,
+    "lpr": 244.4,
     "dsr": 1139.33
   },
   {
     "Driver": "Johnny Law",
-    "lprPos": 37,
+    "lprPos": 38,
     "dsrPos": 50,
     "lpr": 235,
     "dsr": 1123.5
   },
   {
-    "Driver": "audrey",
-    "lprPos": 38,
-    "dsrPos": 48,
-    "lpr": 234.5,
-    "dsr": 1131.25
-  },
-  {
-    "Driver": "TRC_JP97",
+    "Driver": "Bee",
     "lprPos": 39,
-    "dsrPos": 47,
-    "lpr": 225.65,
-    "dsr": 1133.53
-  },
-  {
-    "Driver": "Frootloop24",
-    "lprPos": 40,
-    "dsrPos": 61,
-    "lpr": 224.9,
-    "dsr": 1088.45
+    "dsrPos": 32,
+    "lpr": 228.9,
+    "dsr": 1178.45
   },
   {
     "Driver": "Spoopimer",
-    "lprPos": 41,
-    "dsrPos": 58,
+    "lprPos": 40,
+    "dsrPos": 60,
     "lpr": 217,
     "dsr": 1094.5
   },
   {
     "Driver": "Bonesetter",
-    "lprPos": 42,
-    "dsrPos": 25,
+    "lprPos": 41,
+    "dsrPos": 27,
     "lpr": 216,
     "dsr": 1186
   },
   {
-    "Driver": "Bee",
-    "lprPos": 43,
-    "dsrPos": 36,
-    "lpr": 212.9,
-    "dsr": 1164.45
-  },
-  {
     "Driver": "Paiute24",
-    "lprPos": 44,
-    "dsrPos": 23,
+    "lprPos": 42,
+    "dsrPos": 24,
     "lpr": 205.6,
     "dsr": 1190.8
   },
   {
+    "Driver": "Frootloop24",
+    "lprPos": 43,
+    "dsrPos": 63,
+    "lpr": 202.9,
+    "dsr": 1088.45
+  },
+  {
     "Driver": "TRC_SkArthur",
-    "lprPos": 45,
-    "dsrPos": 28,
-    "lpr": 202.5,
+    "lprPos": 44,
+    "dsrPos": 30,
+    "lpr": 194.5,
     "dsr": 1183.45
   },
   {
-    "Driver": "TRC_Floko",
-    "lprPos": 46,
-    "dsrPos": 49,
-    "lpr": 191.25,
-    "dsr": 1126.13
+    "Driver": "D. Kralj",
+    "lprPos": 45,
+    "dsrPos": 37,
+    "lpr": 179.5,
+    "dsr": 1165.75
   },
   {
     "Driver": "Zak R",
-    "lprPos": 47,
+    "lprPos": 46,
     "dsrPos": 18,
-    "lpr": 182.6,
+    "lpr": 176.6,
     "dsr": 1209.3
   },
   {
     "Driver": "TRC Raiden",
-    "lprPos": 48,
-    "dsrPos": 32,
+    "lprPos": 47,
+    "dsrPos": 33,
     "lpr": 176.6,
     "dsr": 1177.55
   },
   {
+    "Driver": "TRC_JP97",
+    "lprPos": 48,
+    "dsrPos": 48,
+    "lpr": 175.4,
+    "dsr": 1133.53
+  },
+  {
     "Driver": "Dj coconut",
     "lprPos": 49,
-    "dsrPos": 27,
-    "lpr": 175.5,
+    "dsrPos": 29,
+    "lpr": 168.5,
     "dsr": 1183.75
   },
   {
-    "Driver": "DriverX_TRC",
-    "lprPos": 50,
-    "dsrPos": 39,
-    "lpr": 170,
-    "dsr": 1160
-  },
-  {
     "Driver": "DirtyTreeRat",
-    "lprPos": 51,
+    "lprPos": 50,
     "dsrPos": 52,
     "lpr": 164.6,
     "dsr": 1118.3
   },
   {
-    "Driver": "Sauce_Sangoma 23",
-    "lprPos": 52,
-    "dsrPos": 54,
-    "lpr": 159.65,
-    "dsr": 1108.23
+    "Driver": "DriverX_TRC",
+    "lprPos": 51,
+    "dsrPos": 40,
+    "lpr": 163,
+    "dsr": 1160
   },
   {
-    "Driver": "Jasonkhan",
-    "lprPos": 53,
-    "dsrPos": 66,
-    "lpr": 159,
-    "dsr": 1080.75
+    "Driver": "Wrex",
+    "lprPos": 52,
+    "dsrPos": 56,
+    "lpr": 159.5,
+    "dsr": 1103.75
   },
   {
     "Driver": "Daja",
-    "lprPos": 54,
+    "lprPos": 53,
     "dsrPos": 43,
     "lpr": 148.1,
     "dsr": 1140.05
   },
   {
-    "Driver": "GBRC-Trevor-74",
-    "lprPos": 55,
-    "dsrPos": 67,
-    "lpr": 140.55,
-    "dsr": 1078.68
+    "Driver": "Jasonkhan",
+    "lprPos": 54,
+    "dsrPos": 68,
+    "lpr": 144.6,
+    "dsr": 1080.75
   },
   {
     "Driver": "jhkizzle",
-    "lprPos": 56,
-    "dsrPos": 46,
+    "lprPos": 55,
+    "dsrPos": 47,
     "lpr": 139.5,
     "dsr": 1135.75
   },
   {
-    "Driver": "D. Kralj",
+    "Driver": "Sauce_Sangoma 23",
+    "lprPos": 56,
+    "dsrPos": 54,
+    "lpr": 134.9,
+    "dsr": 1108.23
+  },
+  {
+    "Driver": "TRC_Floko",
     "lprPos": 57,
-    "dsrPos": 42,
-    "lpr": 136,
-    "dsr": 1144
+    "dsrPos": 49,
+    "lpr": 133.5,
+    "dsr": 1126.13
   },
   {
     "Driver": "WeWentCarRacing",
     "lprPos": 58,
-    "dsrPos": 63,
+    "dsrPos": 65,
     "lpr": 132.85,
     "dsr": 1084.43
   },
@@ -413,16 +413,16 @@
     "dsr": 1139.5
   },
   {
-    "Driver": "SirCrashalot",
+    "Driver": "GBRC-Trevor-74",
     "lprPos": 60,
-    "dsrPos": 60,
-    "lpr": 128.8,
-    "dsr": 1093.6
+    "dsrPos": 69,
+    "lpr": 126.15,
+    "dsr": 1078.68
   },
   {
     "Driver": "Cam3ron",
     "lprPos": 61,
-    "dsrPos": 71,
+    "dsrPos": 72,
     "lpr": 119.85,
     "dsr": 1073.93
   },
@@ -436,16 +436,16 @@
   {
     "Driver": "Dash",
     "lprPos": 63,
-    "dsrPos": 75,
+    "dsrPos": 76,
     "lpr": 111.2,
     "dsr": 1063.6
   },
   {
-    "Driver": "Wrex",
+    "Driver": "SirCrashalot",
     "lprPos": 64,
-    "dsrPos": 69,
-    "lpr": 101.5,
-    "dsr": 1074.75
+    "dsrPos": 62,
+    "lpr": 104.8,
+    "dsr": 1093.6
   },
   {
     "Driver": "Civier",
@@ -457,51 +457,51 @@
   {
     "Driver": "Kuu",
     "lprPos": 66,
-    "dsrPos": 59,
+    "dsrPos": 61,
     "lpr": 93,
     "dsr": 1094.5
   },
   {
-    "Driver": "Led Tasso",
-    "lprPos": 67,
-    "dsrPos": 56,
-    "lpr": 92,
-    "dsr": 1102
-  },
-  {
     "Driver": "error",
-    "lprPos": 68,
-    "dsrPos": 64,
+    "lprPos": 67,
+    "dsrPos": 66,
     "lpr": 91,
     "dsr": 1081.5
   },
   {
-    "Driver": "Flavio gavatorie",
-    "lprPos": 69,
+    "Driver": "Led Tasso",
+    "lprPos": 68,
     "dsrPos": 57,
-    "lpr": 88.5,
-    "dsr": 1098.25
+    "lpr": 87,
+    "dsr": 1102
   },
   {
     "Driver": "Walter",
-    "lprPos": 70,
-    "dsrPos": 81,
+    "lprPos": 69,
+    "dsrPos": 83,
     "lpr": 85,
     "dsr": 1056.5
   },
   {
     "Driver": "TRCLap-Em Racing",
-    "lprPos": 71,
-    "dsrPos": 83,
+    "lprPos": 70,
+    "dsrPos": 85,
     "lpr": 82.2,
     "dsr": 1055.73
   },
   {
-    "Driver": "VV$_MikeLowrey",
+    "Driver": "Adrian",
+    "lprPos": 71,
+    "dsrPos": 59,
+    "lpr": 80,
+    "dsr": 1098
+  },
+  {
+    "Driver": "CD12176",
     "lprPos": 72,
-    "dsrPos": 62,
-    "lpr": 74.6,
-    "dsr": 1085.3
+    "dsrPos": 75,
+    "lpr": 79.7,
+    "dsr": 1065.85
   },
   {
     "Driver": "Dom",
@@ -513,84 +513,84 @@
   {
     "Driver": "TRC Lé chef",
     "lprPos": 74,
-    "dsrPos": 73,
+    "dsrPos": 74,
     "lpr": 71,
     "dsr": 1069.5
   },
   {
-    "Driver": "TRC_Isaiah",
-    "lprPos": 75,
-    "dsrPos": 80,
-    "lpr": 69.8,
-    "dsr": 1057.7
-  },
-  {
-    "Driver": "Speedy_McSpeed",
-    "lprPos": 76,
-    "dsrPos": 91,
-    "lpr": 66.75,
-    "dsr": 1045.88
-  },
-  {
     "Driver": "DarkPC",
-    "lprPos": 77,
+    "lprPos": 75,
     "dsrPos": 105,
     "lpr": 65.95,
     "dsr": 1030.98
   },
   {
     "Driver": "Bond",
-    "lprPos": 78,
+    "lprPos": 76,
     "dsrPos": 104,
     "lpr": 62.7,
     "dsr": 1031.35
   },
   {
     "Driver": "NRock302",
-    "lprPos": 79,
-    "dsrPos": 78,
+    "lprPos": 77,
+    "dsrPos": 80,
     "lpr": 62,
     "dsr": 1061
   },
   {
+    "Driver": "VV$_MikeLowrey",
+    "lprPos": 78,
+    "dsrPos": 64,
+    "lpr": 60.6,
+    "dsr": 1085.3
+  },
+  {
     "Driver": "Fri9875",
-    "lprPos": 80,
-    "dsrPos": 65,
+    "lprPos": 79,
+    "dsrPos": 67,
     "lpr": 59.2,
     "dsr": 1081.4
   },
   {
+    "Driver": "TRC_Isaiah",
+    "lprPos": 80,
+    "dsrPos": 82,
+    "lpr": 58.6,
+    "dsr": 1057.7
+  },
+  {
     "Driver": "TheFunkyMunky",
     "lprPos": 81,
-    "dsrPos": 70,
+    "dsrPos": 71,
     "lpr": 58.2,
     "dsr": 1074.5
   },
   {
-    "Driver": "Adrian",
+    "Driver": "Speedy_McSpeed",
     "lprPos": 82,
-    "dsrPos": 68,
-    "lpr": 56.6,
-    "dsr": 1078.3
+    "dsrPos": 91,
+    "lpr": 57.25,
+    "dsr": 1045.88
   },
   {
-    "Driver": "TimedTim",
+    "Driver": "Max Verspacey",
     "lprPos": 83,
-    "dsrPos": 117,
-    "lpr": 56.5,
-    "dsr": 1023.75
+    "dsrPos": 78,
+    "lpr": 57.2,
+    "dsr": 1062.6
   },
   {
-    "Driver": "CD12176",
+    "Driver": "Flavio gavatorie",
     "lprPos": 84,
-    "dsrPos": 88,
-    "lpr": 50.5,
-    "dsr": 1047.25
+    "dsrPos": 58,
+    "lpr": 52,
+    "dsr": 1098.25
   },
   {
     "Driver": "HighRev",
     "lprPos": 85,
-    "dsrPos": 76,
+    "dsrPos": 77,
     "lpr": 50,
     "dsr": 1063
   },
@@ -616,32 +616,32 @@
     "dsr": 1036.13
   },
   {
-    "Driver": "FISH",
+    "Driver": "TimedTim",
     "lprPos": 89,
+    "dsrPos": 119,
+    "lpr": 42.5,
+    "dsr": 1023.75
+  },
+  {
+    "Driver": "FISH",
+    "lprPos": 90,
     "dsrPos": 106,
     "lpr": 41,
     "dsr": 1030.5
   },
   {
     "Driver": "Brinks",
-    "lprPos": 90,
-    "dsrPos": 79,
+    "lprPos": 91,
+    "dsrPos": 81,
     "lpr": 38.4,
     "dsr": 1057.8
   },
   {
     "Driver": "Vain",
-    "lprPos": 91,
+    "lprPos": 92,
     "dsrPos": 97,
     "lpr": 38,
     "dsr": 1039
-  },
-  {
-    "Driver": "Max Verspacey",
-    "lprPos": 92,
-    "dsrPos": 87,
-    "lpr": 37.2,
-    "dsr": 1048.6
   },
   {
     "Driver": "Zuszka",
@@ -651,849 +651,849 @@
     "dsr": 1045.95
   },
   {
-    "Driver": "Shaolin Trunk",
-    "lprPos": 94,
-    "dsrPos": 86,
-    "lpr": 34,
-    "dsr": 1050.9
-  },
-  {
-    "Driver": "Drhoneydude",
-    "lprPos": 95,
-    "dsrPos": 121,
-    "lpr": 30.9,
-    "dsr": 1022.7
-  },
-  {
     "Driver": "ravenman2222",
-    "lprPos": 96,
-    "dsrPos": 85,
+    "lprPos": 94,
+    "dsrPos": 87,
     "lpr": 30.5,
     "dsr": 1053.25
   },
   {
     "Driver": "Matt",
-    "lprPos": 97,
-    "dsrPos": 112,
+    "lprPos": 95,
+    "dsrPos": 113,
     "lpr": 30,
     "dsr": 1027
   },
   {
+    "Driver": "SuperSnafu",
+    "lprPos": 96,
+    "dsrPos": 110,
+    "lpr": 30,
+    "dsr": 1029
+  },
+  {
     "Driver": "Kajzer",
-    "lprPos": 98,
-    "dsrPos": 113,
+    "lprPos": 97,
+    "dsrPos": 114,
     "lpr": 29.75,
     "dsr": 1025.875
   },
   {
-    "Driver": "Trust",
-    "lprPos": 99,
-    "dsrPos": 72,
-    "lpr": 29.5,
-    "dsr": 1072
-  },
-  {
-    "Driver": "Monkey D Luffy",
-    "lprPos": 100,
-    "dsrPos": 124,
-    "lpr": 29.2,
-    "dsr": 1020.6
-  },
-  {
     "Driver": "LactoseFree",
-    "lprPos": 101,
+    "lprPos": 98,
     "dsrPos": 144,
     "lpr": 28.5,
     "dsr": 1014.25
   },
   {
-    "Driver": "Kaylan Mawa",
-    "lprPos": 102,
-    "dsrPos": 77,
-    "lpr": 28,
-    "dsr": 1062
-  },
-  {
     "Driver": "Alexsenna71",
-    "lprPos": 103,
-    "dsrPos": 115,
+    "lprPos": 99,
+    "dsrPos": 116,
     "lpr": 28,
     "dsr": 1024
   },
   {
     "Driver": "M. van Doorn",
-    "lprPos": 104,
+    "lprPos": 100,
     "dsrPos": 102,
     "lpr": 26,
     "dsr": 1033
   },
   {
     "Driver": "Di.nkleberg",
-    "lprPos": 105,
+    "lprPos": 101,
     "dsrPos": 96,
     "lpr": 24,
     "dsr": 1040
   },
   {
     "Driver": "Losterinho",
-    "lprPos": 106,
+    "lprPos": 102,
     "dsrPos": 89,
     "lpr": 24,
     "dsr": 1046
   },
   {
-    "Driver": "TRC Virgolini",
-    "lprPos": 107,
-    "dsrPos": 84,
-    "lpr": 23.5,
-    "dsr": 1055.25
-  },
-  {
-    "Driver": "Cipher",
-    "lprPos": 108,
-    "dsrPos": 127,
-    "lpr": 22.65,
-    "dsr": 1019.725
-  },
-  {
-    "Driver": "Schnecke",
-    "lprPos": 109,
-    "dsrPos": 130,
-    "lpr": 22.6,
-    "dsr": 1018.3
+    "Driver": "Drhoneydude",
+    "lprPos": 103,
+    "dsrPos": 122,
+    "lpr": 23.4,
+    "dsr": 1022.7
   },
   {
     "Driver": "Dantenero",
-    "lprPos": 110,
+    "lprPos": 104,
     "dsrPos": 109,
     "lpr": 22.4,
     "dsr": 1029.2
   },
   {
+    "Driver": "Cipher",
+    "lprPos": 105,
+    "dsrPos": 128,
+    "lpr": 21.4,
+    "dsr": 1019.725
+  },
+  {
     "Driver": "Oscarisdecent",
-    "lprPos": 111,
+    "lprPos": 106,
     "dsrPos": 107,
     "lpr": 20,
     "dsr": 1030
   },
   {
     "Driver": "A. Cruz",
-    "lprPos": 112,
-    "dsrPos": 122,
+    "lprPos": 107,
+    "dsrPos": 123,
     "lpr": 20,
     "dsr": 1022
   },
   {
     "Driver": "Lando",
-    "lprPos": 113,
-    "dsrPos": 114,
+    "lprPos": 108,
+    "dsrPos": 115,
     "lpr": 19.5,
     "dsr": 1025.75
   },
   {
     "Driver": "Bamma",
-    "lprPos": 114,
-    "dsrPos": 119,
+    "lprPos": 109,
+    "dsrPos": 120,
     "lpr": 19.2,
     "dsr": 1023.6
   },
   {
     "Driver": "Nrock302",
-    "lprPos": 115,
+    "lprPos": 110,
     "dsrPos": 139,
     "lpr": 18.5,
     "dsr": 1015.25
   },
   {
     "Driver": "IMP-",
-    "lprPos": 116,
+    "lprPos": 111,
     "dsrPos": 95,
     "lpr": 18.4,
     "dsr": 1041.3
   },
   {
     "Driver": "DemonStravitex",
-    "lprPos": 117,
+    "lprPos": 112,
     "dsrPos": 140,
     "lpr": 18,
     "dsr": 1015
   },
   {
     "Driver": "Zero",
-    "lprPos": 118,
-    "dsrPos": 153,
+    "lprPos": 113,
+    "dsrPos": 154,
     "lpr": 16.5,
     "dsr": 1010.25
   },
   {
+    "Driver": "Shaolin Trunk",
+    "lprPos": 114,
+    "dsrPos": 88,
+    "lpr": 16,
+    "dsr": 1050.9
+  },
+  {
+    "Driver": "Monkey D Luffy",
+    "lprPos": 115,
+    "dsrPos": 125,
+    "lpr": 15.7,
+    "dsr": 1020.6
+  },
+  {
     "Driver": "ChanceGryphon99",
-    "lprPos": 119,
-    "dsrPos": 183,
+    "lprPos": 116,
+    "dsrPos": 184,
     "lpr": 15.1,
     "dsr": 1004.275
   },
   {
     "Driver": "Da Biggie Cheese",
-    "lprPos": 120,
+    "lprPos": 117,
     "dsrPos": 94,
     "lpr": 15,
     "dsr": 1041.5
   },
   {
     "Driver": "U2SLOW",
-    "lprPos": 121,
-    "dsrPos": 132,
+    "lprPos": 118,
+    "dsrPos": 133,
     "lpr": 15,
     "dsr": 1017.5
   },
   {
+    "Driver": "Schnecke",
+    "lprPos": 119,
+    "dsrPos": 131,
+    "lpr": 14.6,
+    "dsr": 1018.3
+  },
+  {
     "Driver": "MacMiller",
-    "lprPos": 122,
-    "dsrPos": 173,
+    "lprPos": 120,
+    "dsrPos": 174,
     "lpr": 14.5,
     "dsr": 1005.25
   },
   {
-    "Driver": "Robert Insabella",
-    "lprPos": 123,
-    "dsrPos": 161,
-    "lpr": 14.4,
-    "dsr": 1007.4
-  },
-  {
-    "Driver": "SuperSnafu",
-    "lprPos": 124,
-    "dsrPos": 136,
-    "lpr": 14,
-    "dsr": 1017
+    "Driver": "Gurveer",
+    "lprPos": 121,
+    "dsrPos": 148,
+    "lpr": 12.8,
+    "dsr": 1013.4
   },
   {
     "Driver": "TurtleTurtle",
-    "lprPos": 125,
-    "dsrPos": 152,
+    "lprPos": 122,
+    "dsrPos": 153,
     "lpr": 12.8,
     "dsr": 1010.4
   },
   {
     "Driver": "Pacman",
-    "lprPos": 126,
+    "lprPos": 123,
     "dsrPos": 138,
     "lpr": 12.65,
     "dsr": 1016.325
   },
   {
     "Driver": "T.Allen",
-    "lprPos": 127,
-    "dsrPos": 154,
+    "lprPos": 124,
+    "dsrPos": 155,
     "lpr": 12,
     "dsr": 1010
   },
   {
-    "Driver": "Brachi",
-    "lprPos": 128,
-    "dsrPos": 133,
-    "lpr": 11,
-    "dsr": 1017.5
-  },
-  {
     "Driver": "TheTattedFarmer",
-    "lprPos": 129,
-    "dsrPos": 120,
+    "lprPos": 125,
+    "dsrPos": 121,
     "lpr": 10.5,
     "dsr": 1023.25
   },
   {
+    "Driver": "Robert Insabella",
+    "lprPos": 126,
+    "dsrPos": 162,
+    "lpr": 10.4,
+    "dsr": 1007.4
+  },
+  {
     "Driver": "Jose Aviles",
-    "lprPos": 130,
+    "lprPos": 127,
     "dsrPos": 92,
     "lpr": 10.25,
     "dsr": 1043.125
   },
   {
     "Driver": "FabledOldSoul",
-    "lprPos": 131,
-    "dsrPos": 162,
+    "lprPos": 128,
+    "dsrPos": 163,
     "lpr": 10,
     "dsr": 1007
   },
   {
     "Driver": "GOLD_Jaydexas",
-    "lprPos": 132,
+    "lprPos": 129,
     "dsrPos": 141,
     "lpr": 10,
     "dsr": 1015
   },
   {
     "Driver": "MagonZ",
-    "lprPos": 133,
-    "dsrPos": 126,
+    "lprPos": 130,
+    "dsrPos": 127,
     "lpr": 9.6,
     "dsr": 1019.8
   },
   {
     "Driver": "Taleur65",
-    "lprPos": 134,
-    "dsrPos": 178,
+    "lprPos": 131,
+    "dsrPos": 179,
     "lpr": 9.6,
     "dsr": 1004.8
   },
   {
-    "Driver": "pafflique",
-    "lprPos": 135,
-    "dsrPos": 101,
-    "lpr": 9.5,
-    "dsr": 1034.25
-  },
-  {
     "Driver": "___",
-    "lprPos": 136,
-    "dsrPos": 157,
+    "lprPos": 132,
+    "dsrPos": 158,
     "lpr": 9.5,
     "dsr": 1008.75
   },
   {
+    "Driver": "Trust",
+    "lprPos": 133,
+    "dsrPos": 73,
+    "lpr": 9,
+    "dsr": 1072
+  },
+  {
     "Driver": "Kion-Wuf",
-    "lprPos": 137,
-    "dsrPos": 180,
+    "lprPos": 134,
+    "dsrPos": 181,
     "lpr": 9,
     "dsr": 1004.5
   },
   {
     "Driver": "Gigi",
-    "lprPos": 138,
-    "dsrPos": 110,
+    "lprPos": 135,
+    "dsrPos": 111,
     "lpr": 8,
     "dsr": 1028.75
   },
   {
     "Driver": "Mitchell1",
-    "lprPos": 139,
-    "dsrPos": 149,
+    "lprPos": 136,
+    "dsrPos": 150,
     "lpr": 8,
     "dsr": 1012
   },
   {
     "Driver": "METAisLame!",
-    "lprPos": 140,
+    "lprPos": 137,
     "dsrPos": 145,
     "lpr": 8,
     "dsr": 1014
   },
   {
     "Driver": "Thorsten_0911",
-    "lprPos": 141,
-    "dsrPos": 166,
+    "lprPos": 138,
+    "dsrPos": 167,
     "lpr": 8,
     "dsr": 1006
   },
   {
     "Driver": "piece-duke",
-    "lprPos": 142,
+    "lprPos": 139,
     "dsrPos": 134,
     "lpr": 7,
     "dsr": 1017.5
   },
   {
     "Driver": "Hikuri",
-    "lprPos": 143,
-    "dsrPos": 155,
+    "lprPos": 140,
+    "dsrPos": 156,
     "lpr": 7,
     "dsr": 1009.5
   },
   {
-    "Driver": "RB-Racing",
-    "lprPos": 144,
-    "dsrPos": 163,
+    "Driver": "pafflique",
+    "lprPos": 141,
+    "dsrPos": 101,
     "lpr": 6,
-    "dsr": 1007
+    "dsr": 1034.25
   },
   {
     "Driver": "Arun",
-    "lprPos": 145,
-    "dsrPos": 176,
+    "lprPos": 142,
+    "dsrPos": 177,
     "lpr": 6,
     "dsr": 1005
   },
   {
     "Driver": "Bexie",
-    "lprPos": 146,
-    "dsrPos": 193,
+    "lprPos": 143,
+    "dsrPos": 194,
     "lpr": 5.6,
     "dsr": 1002.8
   },
   {
     "Driver": "Faygo",
-    "lprPos": 147,
-    "dsrPos": 175,
+    "lprPos": 144,
+    "dsrPos": 176,
     "lpr": 5,
     "dsr": 1005.1
   },
   {
     "Driver": "zoe",
-    "lprPos": 148,
+    "lprPos": 145,
     "dsrPos": 143,
     "lpr": 5,
     "dsr": 1014.5
   },
   {
     "Driver": "Mp77",
-    "lprPos": 149,
-    "dsrPos": 165,
+    "lprPos": 146,
+    "dsrPos": 166,
     "lpr": 5,
     "dsr": 1006.5
   },
   {
     "Driver": "NightWalker00",
-    "lprPos": 150,
-    "dsrPos": 181,
+    "lprPos": 147,
+    "dsrPos": 182,
     "lpr": 5,
     "dsr": 1004.5
   },
   {
     "Driver": "TRC_Eracerdesign",
-    "lprPos": 151,
-    "dsrPos": 167,
+    "lprPos": 148,
+    "dsrPos": 168,
     "lpr": 4.8,
     "dsr": 1006
   },
   {
-    "Driver": "Old-Bean-75",
-    "lprPos": 152,
-    "dsrPos": 202,
-    "lpr": 4,
-    "dsr": 1000.9
-  },
-  {
-    "Driver": "Fish",
-    "lprPos": 153,
-    "dsrPos": 204,
-    "lpr": 4,
-    "dsr": 1000
-  },
-  {
     "Driver": "Bob",
-    "lprPos": 154,
-    "dsrPos": 156,
+    "lprPos": 149,
+    "dsrPos": 157,
     "lpr": 4,
     "dsr": 1009
   },
   {
     "Driver": "Sikorsky",
-    "lprPos": 155,
-    "dsrPos": 150,
+    "lprPos": 150,
+    "dsrPos": 151,
     "lpr": 4,
     "dsr": 1012
   },
   {
     "Driver": "Jafo",
-    "lprPos": 156,
-    "dsrPos": 199,
+    "lprPos": 151,
+    "dsrPos": 200,
     "lpr": 4,
     "dsr": 1002
   },
   {
-    "Driver": "L. QUIROGA",
-    "lprPos": 157,
-    "dsrPos": 159,
-    "lpr": 3.5,
-    "dsr": 1007.75
-  },
-  {
     "Driver": "Vitto23",
-    "lprPos": 158,
-    "dsrPos": 185,
-    "lpr": 3.5,
-    "dsr": 1003.75
-  },
-  {
-    "Driver": "Cj_Garcia_Austin",
-    "lprPos": 159,
+    "lprPos": 152,
     "dsrPos": 186,
     "lpr": 3.5,
     "dsr": 1003.75
   },
   {
-    "Driver": "Rim Reaper",
-    "lprPos": 160,
+    "Driver": "Cj_Garcia_Austin",
+    "lprPos": 153,
     "dsrPos": 187,
     "lpr": 3.5,
     "dsr": 1003.75
   },
   {
-    "Driver": "YankeeAmerican",
-    "lprPos": 161,
+    "Driver": "Rim Reaper",
+    "lprPos": 154,
     "dsrPos": 188,
     "lpr": 3.5,
     "dsr": 1003.75
   },
   {
+    "Driver": "YankeeAmerican",
+    "lprPos": 155,
+    "dsrPos": 189,
+    "lpr": 3.5,
+    "dsr": 1003.75
+  },
+  {
     "Driver": "TRC_Coronet",
-    "lprPos": 162,
+    "lprPos": 156,
     "dsrPos": 103,
     "lpr": 3,
     "dsr": 1033
   },
   {
-    "Driver": "Yannick D.",
-    "lprPos": 163,
-    "dsrPos": 170,
-    "lpr": 3,
-    "dsr": 1005.5
-  },
-  {
     "Driver": "Cupati",
-    "lprPos": 164,
-    "dsrPos": 189,
+    "lprPos": 157,
+    "dsrPos": 190,
     "lpr": 3,
     "dsr": 1003.5
   },
   {
     "Driver": "L0usTiK",
-    "lprPos": 165,
-    "dsrPos": 160,
+    "lprPos": 158,
+    "dsrPos": 161,
     "lpr": 3,
     "dsr": 1007.5
   },
   {
     "Driver": "Stenn_NL",
-    "lprPos": 166,
+    "lprPos": 159,
     "dsrPos": 171,
     "lpr": 3,
     "dsr": 1005.5
   },
   {
     "Driver": "Me_Vs_Sobriety",
-    "lprPos": 167,
-    "dsrPos": 200,
+    "lprPos": 160,
+    "dsrPos": 201,
     "lpr": 2.5,
     "dsr": 1001.25
   },
   {
     "Driver": "Reddog",
-    "lprPos": 168,
-    "dsrPos": 191,
+    "lprPos": 161,
+    "dsrPos": 192,
     "lpr": 2.4,
     "dsr": 1003.2
   },
   {
     "Driver": "T. Luyben",
-    "lprPos": 169,
-    "dsrPos": 177,
+    "lprPos": 162,
+    "dsrPos": 178,
     "lpr": 2,
     "dsr": 1005
   },
   {
     "Driver": "alepi86",
-    "lprPos": 170,
-    "dsrPos": 201,
+    "lprPos": 163,
+    "dsrPos": 202,
     "lpr": 2,
     "dsr": 1001
   },
   {
     "Driver": "Marcy",
-    "lprPos": 171,
-    "dsrPos": 194,
+    "lprPos": 164,
+    "dsrPos": 195,
     "lpr": 1.6,
     "dsr": 1002.8
   },
   {
-    "Driver": "SargentSKOL",
-    "lprPos": 172,
-    "dsrPos": 108,
-    "lpr": 1.5,
-    "dsr": 1029.75
-  },
-  {
-    "Driver": "Monkey D Dragon",
-    "lprPos": 173,
-    "dsrPos": 203,
-    "lpr": 1.5,
-    "dsr": 1000.75
-  },
-  {
     "Driver": "FRootloop24",
-    "lprPos": 174,
-    "dsrPos": 196,
+    "lprPos": 165,
+    "dsrPos": 197,
     "lpr": 1,
     "dsr": 1002.5
   },
   {
     "Driver": "Homer",
-    "lprPos": 175,
+    "lprPos": 166,
     "dsrPos": 137,
     "lpr": 0,
     "dsr": 1016.5
   },
   {
     "Driver": "dipshi",
-    "lprPos": 176,
-    "dsrPos": 123,
+    "lprPos": 167,
+    "dsrPos": 124,
     "lpr": 0,
     "dsr": 1021
   },
   {
     "Driver": "G.Cinelli",
-    "lprPos": 177,
-    "dsrPos": 131,
+    "lprPos": 168,
+    "dsrPos": 132,
     "lpr": 0,
     "dsr": 1018
   },
   {
     "Driver": "@Twaxyy",
-    "lprPos": 178,
-    "dsrPos": 128,
+    "lprPos": 169,
+    "dsrPos": 129,
     "lpr": 0,
     "dsr": 1019
   },
   {
     "Driver": "F. Lessi",
-    "lprPos": 179,
-    "dsrPos": 190,
+    "lprPos": 170,
+    "dsrPos": 191,
     "lpr": 0,
     "dsr": 1003.5
   },
   {
+    "Driver": "SargentSKOL",
+    "lprPos": 171,
+    "dsrPos": 108,
+    "lpr": 0,
+    "dsr": 1029.75
+  },
+  {
     "Driver": "Deltone_HF",
-    "lprPos": 180,
-    "dsrPos": 129,
+    "lprPos": 172,
+    "dsrPos": 130,
     "lpr": 0,
     "dsr": 1018.4
   },
   {
     "Driver": "Nexar-X7",
-    "lprPos": 181,
-    "dsrPos": 179,
+    "lprPos": 173,
+    "dsrPos": 180,
     "lpr": 0,
     "dsr": 1004.8
   },
   {
     "Driver": "TRC Tidy128",
-    "lprPos": 182,
-    "dsrPos": 192,
+    "lprPos": 174,
+    "dsrPos": 193,
     "lpr": 0,
     "dsr": 1003.2
   },
   {
     "Driver": "Bizarro__",
-    "lprPos": 183,
+    "lprPos": 175,
     "dsrPos": 213,
     "lpr": 0,
     "dsr": 996.4
   },
   {
     "Driver": "Calanx",
-    "lprPos": 184,
-    "dsrPos": 195,
+    "lprPos": 176,
+    "dsrPos": 196,
     "lpr": 0,
     "dsr": 1002.8
   },
   {
     "Driver": "Heisenberg",
-    "lprPos": 185,
-    "dsrPos": 198,
+    "lprPos": 177,
+    "dsrPos": 199,
     "lpr": 0,
     "dsr": 1002.1
   },
   {
     "Driver": "Abhi",
-    "lprPos": 186,
-    "dsrPos": 158,
+    "lprPos": 178,
+    "dsrPos": 159,
     "lpr": 0,
     "dsr": 1008.2
   },
   {
-    "Driver": "Gurveer",
-    "lprPos": 187,
-    "dsrPos": 211,
+    "Driver": "Old-Bean-75",
+    "lprPos": 179,
+    "dsrPos": 203,
     "lpr": 0,
-    "dsr": 999
+    "dsr": 1000.9
   },
   {
     "Driver": "FABIOLP96",
-    "lprPos": 188,
-    "dsrPos": 184,
+    "lprPos": 180,
+    "dsrPos": 185,
     "lpr": 0,
     "dsr": 1004
   },
   {
     "Driver": "Cercas",
-    "lprPos": 189,
+    "lprPos": 181,
     "dsrPos": 214,
     "lpr": 0,
     "dsr": 993.2
   },
   {
     "Driver": "D. Macias",
-    "lprPos": 190,
-    "dsrPos": 111,
+    "lprPos": 182,
+    "dsrPos": 112,
     "lpr": 0,
     "dsr": 1027.25
   },
   {
     "Driver": "Rumli",
-    "lprPos": 191,
+    "lprPos": 183,
     "dsrPos": 212,
     "lpr": 0,
     "dsr": 999
   },
   {
     "Driver": "A. Carrazza",
-    "lprPos": 192,
+    "lprPos": 184,
     "dsrPos": 98,
     "lpr": 0,
     "dsr": 1038
   },
   {
+    "Driver": "Fish",
+    "lprPos": 185,
+    "dsrPos": 205,
+    "lpr": 0,
+    "dsr": 1000
+  },
+  {
     "Driver": "TRC_CodyGP",
-    "lprPos": 193,
+    "lprPos": 186,
     "dsrPos": 147,
     "lpr": 0,
     "dsr": 1013.5
   },
   {
     "Driver": "Larry B",
-    "lprPos": 194,
+    "lprPos": 187,
     "dsrPos": 172,
     "lpr": 0,
     "dsr": 1005.5
   },
   {
     "Driver": "MGR/Le'Kwera",
-    "lprPos": 195,
-    "dsrPos": 116,
+    "lprPos": 188,
+    "dsrPos": 117,
     "lpr": 0,
     "dsr": 1024
   },
   {
     "Driver": "D.Lamber",
-    "lprPos": 196,
-    "dsrPos": 125,
+    "lprPos": 189,
+    "dsrPos": 126,
     "lpr": 0,
     "dsr": 1020.4
   },
   {
     "Driver": "Das1427",
-    "lprPos": 197,
-    "dsrPos": 168,
+    "lprPos": 190,
+    "dsrPos": 169,
     "lpr": 0,
     "dsr": 1006
   },
   {
     "Driver": "TRC BlAcKFiSH6",
-    "lprPos": 198,
+    "lprPos": 191,
     "dsrPos": 146,
     "lpr": 0,
     "dsr": 1014
   },
   {
     "Driver": "Mando",
-    "lprPos": 199,
-    "dsrPos": 182,
+    "lprPos": 192,
+    "dsrPos": 183,
     "lpr": 0,
     "dsr": 1004.4
   },
   {
     "Driver": "FinPeanut",
-    "lprPos": 200,
-    "dsrPos": 210,
+    "lprPos": 193,
+    "dsrPos": 211,
     "lpr": 0,
     "dsr": 999.5
   },
   {
     "Driver": "James Arrow",
-    "lprPos": 201,
-    "dsrPos": 197,
+    "lprPos": 194,
+    "dsrPos": 198,
     "lpr": 0,
     "dsr": 1002.5
   },
   {
     "Driver": "DT",
-    "lprPos": 202,
-    "dsrPos": 205,
+    "lprPos": 195,
+    "dsrPos": 206,
     "lpr": 0,
     "dsr": 1000
   },
   {
     "Driver": "Evorye",
-    "lprPos": 203,
-    "dsrPos": 174,
+    "lprPos": 196,
+    "dsrPos": 175,
     "lpr": 0,
     "dsr": 1005.25
   },
   {
     "Driver": "DG_LIZZARD",
-    "lprPos": 204,
+    "lprPos": 197,
     "dsrPos": 99,
     "lpr": 0,
     "dsr": 1036.875
   },
   {
     "Driver": "Sigi",
-    "lprPos": 205,
-    "dsrPos": 151,
+    "lprPos": 198,
+    "dsrPos": 152,
     "lpr": 0,
     "dsr": 1011.5
   },
   {
+    "Driver": "Kaylan Mawa",
+    "lprPos": 199,
+    "dsrPos": 79,
+    "lpr": 0,
+    "dsr": 1062
+  },
+  {
     "Driver": "TheFlyingTurd",
-    "lprPos": 206,
+    "lprPos": 200,
     "dsrPos": 135,
     "lpr": 0,
     "dsr": 1017.5
   },
   {
     "Driver": "Guido Pitstop",
-    "lprPos": 207,
-    "dsrPos": 164,
+    "lprPos": 201,
+    "dsrPos": 165,
     "lpr": 0,
     "dsr": 1006.75
   },
   {
+    "Driver": "TRC Virgolini",
+    "lprPos": 202,
+    "dsrPos": 86,
+    "lpr": 0,
+    "dsr": 1055.25
+  },
+  {
     "Driver": "Not your friend",
-    "lprPos": 208,
+    "lprPos": 203,
     "dsrPos": 142,
     "lpr": 0,
     "dsr": 1015
   },
   {
     "Driver": "gbradhopkins",
-    "lprPos": 209,
-    "dsrPos": 169,
+    "lprPos": 204,
+    "dsrPos": 170,
     "lpr": 0,
     "dsr": 1005.6
   },
   {
     "Driver": "Ries",
-    "lprPos": 210,
-    "dsrPos": 148,
+    "lprPos": 205,
+    "dsrPos": 149,
     "lpr": 0,
     "dsr": 1012.5
   },
   {
+    "Driver": "RB-Racing",
+    "lprPos": 206,
+    "dsrPos": 164,
+    "lpr": 0,
+    "dsr": 1007
+  },
+  {
+    "Driver": "Yannick D.",
+    "lprPos": 207,
+    "dsrPos": 173,
+    "lpr": 0,
+    "dsr": 1005.5
+  },
+  {
+    "Driver": "Brachi",
+    "lprPos": 208,
+    "dsrPos": 136,
+    "lpr": 0,
+    "dsr": 1017.5
+  },
+  {
     "Driver": "Metallic Knight",
-    "lprPos": 211,
-    "dsrPos": 206,
+    "lprPos": 209,
+    "dsrPos": 207,
     "lpr": 0,
     "dsr": 1000
   },
   {
+    "Driver": "L. QUIROGA",
+    "lprPos": 210,
+    "dsrPos": 160,
+    "lpr": 0,
+    "dsr": 1007.75
+  },
+  {
+    "Driver": "Monkey D Dragon",
+    "lprPos": 211,
+    "dsrPos": 204,
+    "lpr": 0,
+    "dsr": 1000.75
+  },
+  {
     "Driver": "Rickstar_UK",
     "lprPos": 212,
-    "dsrPos": 207,
+    "dsrPos": 208,
     "lpr": 0,
     "dsr": 1000
   },
   {
     "Driver": "Colossalshaft",
     "lprPos": 213,
-    "dsrPos": 208,
+    "dsrPos": 209,
     "lpr": 0,
     "dsr": 1000
   },
   {
     "Driver": "SLS_Generically",
     "lprPos": 214,
-    "dsrPos": 209,
+    "dsrPos": 210,
     "lpr": 0,
     "dsr": 1000
   }
